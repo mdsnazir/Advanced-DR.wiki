@@ -3,7 +3,7 @@ Welcome to the Thermostatically-Controlled-Loads (TCL)- wiki!
 Author: Md Salman Nazir
 https://scholar.google.ca/citations?user=bGzz8S8AAAAJ&hl=en
 
-Provides a simple way to construct A- and B-matrices that govern the dynamics of a large population of TCLs such as air-conditioners, water-heaters, refrigerators and HVAC systems. 
+This MATLAB code base provides a simple way to construct A- and B-matrices that govern the dynamics of a large population of TCLs such as air-conditioners, water-heaters, refrigerators and HVAC systems. 
 
 Relevant papers: 
 
