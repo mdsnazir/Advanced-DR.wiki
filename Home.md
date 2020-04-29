@@ -1,9 +1,12 @@
-Welcome to the Thermostatically-Controlled-Loads (TCL)- wiki!
+**Welcome to the Advanced-DR- wiki!**
+
+__Advanced demand response algorithms to control residential loads, with focus on Thermostatically-Controlled-Loads (TCLs)__
+
 
 Author: Md Salman Nazir
 https://scholar.google.ca/citations?user=bGzz8S8AAAAJ&hl=en
 
-This MATLAB code base provides a simple way to construct A- and B-matrices that govern the dynamics of a large population of TCLs such as air-conditioners, water-heaters, refrigerators and HVAC systems. 
+This MATLAB code base provides some foundational blocks and examples for modeling and controlling the dynamics of a large population of TCLs such as air-conditioners, water-heaters, refrigerators and HVAC systems. 
 
 Relevant papers: 
 
