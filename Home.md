@@ -1,8 +1,5 @@
 **Welcome to the Advanced-DR- wiki!**
 
-_Advanced demand response algorithms to control residential loads, with focus on Thermostatically-Controlled-Loads (TCLs)_
-
-
 Author: Md Salman Nazir
 https://scholar.google.ca/citations?user=bGzz8S8AAAAJ&hl=en
 
