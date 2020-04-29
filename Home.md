@@ -2,7 +2,7 @@
 
 This MATLAB code base provides some foundational blocks and examples for modeling and controlling the dynamics of a large population of TCLs such as air-conditioners, water-heaters, refrigerators and HVAC systems. 
 
-**Relevant papers: **
+**Relevant papers:**
 
 1. M. S. Nazir and I. A. Hiskens, "A Dynamical Systems Approach to Modeling and Analysis of Transactive Energy Coordination," in IEEE Transactions on Power Systems, vol. 34, no. 5, pp. 4060-4070, Sept. 2019.
 
